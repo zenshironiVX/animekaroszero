@@ -1,0 +1,8 @@
+﻿---ITEM---
+
+---MODULE HEADER---
+<header><h2>เธญเธเธดเน€เธกเธฐเธญเธฑเธเน€เธ”เธ—เธฅเนเธฒเธชเธธเธ”</h2><span><a href="https://www.animewaku.com/anime/" class="see-all">เธ”เธนเธญเธเธดเน€เธกเธฐเธ—เธฑเนเธเธซเธกเธ”</a></span></header>
+---dt_contenedor start---
+<div id="dt_contenedor">
+---body classes---
+<body data-rsssl=1 class="home blog">

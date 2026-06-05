@@ -1,0 +1,79 @@
+.clear,.module .content .items .item:hover>.dtinfo,article,aside,details,figcaption,figure,footer,header,hgroup,menu,nav,section{display:block}
+
+header.main{width:100%;height:70px;float:left;position:fixed;z-index:104;box-shadow:0 10px 5px -7px rgba(0,0,0,.09)}
+
+header.main .hbox{max-width:1200px;height:70px;margin:0 auto;position:relative}
+
+header.main .hbox .logo{float:left;padding:18px 17px 17px;text-align:center}
+
+header.main .hbox .logo img{width:auto;height:32px}
+
+header.main .hbox .search{float:left;padding:14px 0;padding-bottom:0;width:100%}
+
+header.main .hbox .search form{padding:0;width:100%;position:relative;border-radius:5px}
+
+header.main .hbox .search form input[type=text]{border:0;width:100%;height:40px;padding:0 15px;font-size:14px;font-weight:300}
+
+header.main .hbox .search form button[type=submit]{border:0;position:absolute;right:0;top:0;cursor:pointer;padding:12px 15px;font-size:14px}
+
+#contenedor{max-width:1200px;margin:70px auto 0}
+
+.module .content .items{width:100%;float:left;margin-bottom:25px;border-bottom:solid 1px}
+
+.module .content .items:last-child,.module .content .list_genres:last-child{border-bottom:0}
+
+.module .content .items .item{width:calc(100%/ 4);float:left;margin:0;padding:5px;position:relative}
+
+.module .content.full_width_layout .items .item{width:calc(100%/ 6)}
+
+.module .content .items .se{width:20%;margin:0;padding:10px}
+
+.module .content .items .item .poster{width:100%;height:100%;float:left;position:relative;overflow:hidden;margin:0;padding-top:140%}
+
+.module .content .items .item .poster a .see{width:100%;height:100%;position:absolute;top:0;right:0;transition:none;z-index:1}
+
+.module .content .items .item .poster a:hover>.see{background:url(../../../../../../../../themes/animekiniv2/assets/css/img/play.png) 50% 50% no-repeat}
+
+.module .content .items .item .poster .rating{position:absolute;bottom:0;right:0;padding:2px 5px;line-height:18px;font-size:13px}
+
+.module .content .items .item .poster img{width:100%;height:auto;margin-top:-140%}
+
+.module .content .items .item .poster:hover>img{-webkit-filter:blur(1px) brightness(.5)}
+
+.module .content .items .item .data{float:left;width:100%;margin-bottom:10px;margin-top:15px}
+
+.module .content .items .item .data h3{font-weight:500;font-size:14px;line-height:20px;margin-bottom:1px;width:100%;float:left;text-overflow:ellipsis;white-space:nowrap;overflow:hidden}
+
+.module .content .items .item .data span{float:left;width:100%;line-height:1.5;font-size:12px;text-overflow:ellipsis;white-space:nowrap;overflow:hidden}
+
+.module .content .items .item .data span.serie{font-weight:500}
+
+.module .content .items .item .dtinfo{display:none;position:absolute;top:10px;width:308px;height:207px;border:1px solid;z-index:3}
+
+.module .content .items .item .left{right:-318px}
+
+.module .content .items .item .right{left:-318px}
+
+body.page-template-top_imdb .module .content .items .item .poster .rating{width:100%;font-size:20px;-webkit-border-radius:0;-moz-border-radius:0;border-radius:0;text-align:center;padding:8px 0;bottom:0;left:0}
+
+.module .content .items .episodes{width:33.33%}
+
+.module .content .items .episodes .poster{padding-top:55%;width:100%;height:auto}
+
+.module .content .items .episodes .poster img{margin-top:-55%;position:absolute}
+
+.module .content .items .episodes .poster .season_m{padding:16% 0}
+
+.module .content .items .episodes .poster .season_m span.b{font-size:30px}
+
+.module .content .items .item .data h3 span.flag{width:12px;height:12px;float:left;margin-right:5px;margin-top:3px}
+
+.module .content .items .episodes .poster span.serie{position:absolute;bottom:0;left:0;padding:5px 10px;font-size:13px}
+
+.module .content .items .episodes .poster:hover>span.serie{display:none}
+
+header.main .hbox .register_active>.search{width:180px}
+
+.module .content .items .item .dfeatur{position:relative;padding-left:34px}
+
+.module .content .items .item .dfeatur .mark{position:absolute;left:0;top:0;padding:0 3px;margin-top:-1px}
